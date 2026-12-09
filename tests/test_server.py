@@ -160,7 +160,7 @@ class ItemsApiContractTests(unittest.TestCase):
         self.assertNotIn('host="', text)
         self.assertNotIn('site="', text)
         self.assertNotIn('environment="', text)
-        self.assertIn('app_build_info{version="1.0.0",backend="memory"} 1', text)
+        self.assertIn('app_build_info{version="1.0.1",backend="memory"} 1', text)
         self.assertIn('app_fault_active{type="latency"} 0', text)
 
     def test_fault_injection_auth_ttl_cap_and_metrics_marker(self):
