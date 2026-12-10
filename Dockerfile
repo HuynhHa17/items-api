@@ -6,7 +6,7 @@ WORKDIR /srv
 COPY requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY items_api ./items_api
+COPY shop_api ./shop_api
 
 USER 10001
 ENV PYTHONUNBUFFERED=1 \
@@ -18,4 +18,4 @@ ENV PYTHONUNBUFFERED=1 \
 
 EXPOSE 9898 9797
 
-CMD ["python", "-m", "items_api.server"]
+CMD ["python", "-m", "shop_api.server"]

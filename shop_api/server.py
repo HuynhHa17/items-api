@@ -23,7 +23,7 @@ from urllib.parse import parse_qs, quote, urlsplit, urlunsplit
 import urllib.request
 import uuid
 
-from items_api import __version__
+from shop_api import __version__
 
 try:
     import psycopg

@@ -5,7 +5,7 @@ import unittest
 import urllib.error
 import urllib.request
 
-from items_api.server import (
+from shop_api.server import (
     FaultController,
     MemoryStore,
     PaymentNoDbStore,

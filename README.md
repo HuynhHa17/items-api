@@ -1,4 +1,4 @@
-# items-api (`shop-api` v2.0.0)
+# shop-api (`v2.0.0`)
 
 Lightweight multi-role shoe shop REST microservice (`SERVICE_ROLE=catalog|order|payment`) with separated application, OpenMetrics, and bounded fault-injection HTTP ports. Designed for non-root, read-only container deployments (`linux/amd64` and `linux/arm64`) backed by either pooled PostgreSQL or bounded in-memory storage.
 

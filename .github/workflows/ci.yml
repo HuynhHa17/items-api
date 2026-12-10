@@ -24,7 +24,7 @@ jobs:
         run: python -m unittest discover -s tests -t . -v
       - name: Verify zero coupling to external observability project names
         run: |
-          if grep -ri "\bmoni" items_api tests Dockerfile README.md; then
+          if grep -ri "\bmoni" shop_api tests Dockerfile README.md; then
             echo "Found forbidden coupling string in repository"
             exit 1
           fi
