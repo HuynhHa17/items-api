@@ -30,7 +30,7 @@ jobs:
           fi
 
   publish:
-    name: Build & Push Image (linux/amd64)
+    name: Build & Push Image (linux/amd64,linux/arm64)
     needs: test
     if: github.event_name == 'push'
     runs-on: ubuntu-latest
